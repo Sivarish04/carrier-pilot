@@ -64,7 +64,7 @@ st.markdown("""
     }
     h1, h2, h3 { color: #f8fafc !important; }
     </style>
-""", unsafe_content_allowed=True)
+""", unsafe_allow_html=True)
 
 # --- AI Logic ---
 def analyze_resume(pdf_file, api_key):
@@ -116,10 +116,10 @@ def main():
     with col1:
         st.markdown("### 🧭 Carrier Pilot")
     with col2:
-        st.markdown("<p style='color: #64748b; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; font-weight: bold; margin-top: 10px;'>AI Career Strategist</p>", unsafe_content_allowed=True)
+        st.markdown("<p style='color: #64748b; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; font-weight: bold; margin-top: 10px;'>AI Career Strategist</p>", unsafe_allow_html=True)
 
-    st.markdown("<h1 style='font-size: 3.5rem; font-weight: 900; margin-bottom: 0;'>Navigate Your <span style='color: #60a5fa;'>Future</span></h1>", unsafe_content_allowed=True)
-    st.markdown("<p style='font-size: 1.2rem; color: #94a3b8; max-width: 700px;'>Upload your resume and let our AI-powered strategist map out your next five years.</p>", unsafe_content_allowed=True)
+    st.markdown("<h1 style='font-size: 3.5rem; font-weight: 900; margin-bottom: 0;'>Navigate Your <span style='color: #60a5fa;'>Future</span></h1>", unsafe_allow_html=True)
+    st.markdown("<p style='font-size: 1.2rem; color: #94a3b8; max-width: 700px;'>Upload your resume and let our AI-powered strategist map out your next five years.</p>", unsafe_allow_html=True)
 
     # API Key Input (Sidebar)
     with st.sidebar:
@@ -161,7 +161,7 @@ def main():
                             </div>
                         </div>
                     </div>
-                """, unsafe_content_allowed=True)
+                """, unsafe_allow_html=True)
 
                 col_left, col_right = st.columns(2)
 
@@ -177,7 +177,7 @@ def main():
                                 </div>
                                 <p style='color: #94a3b8; font-size: 0.875rem; margin-top: 0.5rem;'>{company['reason']}</p>
                             </div>
-                        """, unsafe_content_allowed=True)
+                        """, unsafe_allow_html=True)
 
                 with col_right:
                     st.markdown("### 💼 Target Roles")
@@ -191,7 +191,7 @@ def main():
                                 </div>
                                 <p style='color: #94a3b8; font-size: 0.875rem; margin-top: 0.5rem;'>{role['description']}</p>
                             </div>
-                        """, unsafe_content_allowed=True)
+                        """, unsafe_allow_html=True)
 
                 # Roadmap
                 st.markdown("### 📈 5-Year Developmental Roadmap")
@@ -214,7 +214,7 @@ def main():
                                 {"<div><span style='font-size: 0.7rem; color: #64748b; font-weight: bold; display: block; margin-bottom: 0.25rem;'>RECOMMENDED CREDENTIALS</span>" + certs_html + "</div>" if certs_html else ""}
                             </div>
                         </div>
-                    """, unsafe_content_allowed=True)
+                    """, unsafe_allow_html=True)
 
             except Exception as e:
                 st.error(f"An error occurred: {e}")
@@ -228,7 +228,7 @@ def main():
             Developed by <b>Sabariysh Pathmaram M B</b><br>
             Powered by Google Gemini AI • © 2026 Carrier Pilot
         </div>
-    """, unsafe_content_allowed=True)
+    """, unsafe_allow_html=True)
 
 if __name__ == "__main__":
     main()
